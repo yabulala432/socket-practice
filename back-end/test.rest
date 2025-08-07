@@ -1,0 +1,39 @@
+### Create Message
+POST http://localhost:5000/api/messages/68923d020c8a873de47e2c93/68923d330c8a873de47e2c95
+Content-Type: application/json
+
+{
+  "sender": "68923d020c8a873de47e2c93",
+  "receiver": "68923d330c8a873de47e2c95",
+  "text": "And i said yes !"
+}
+
+### Get Messages
+GET http://localhost:5000/api/messages
+
+### Create User 1
+POST http://localhost:5000/api/users
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "email": "user1@example.com",
+  "password": "password123",
+  "sex": "male",
+  "age": 30
+}
+
+### Create User 2
+POST http://localhost:5000/api/users
+Content-Type: application/json
+
+{
+  "username": "user2",
+  "email": "user2@example.com",
+  "password": "password123",
+  "sex": "female",
+  "age": 25
+}
+
+### Get Users
+GET http://localhost:5000/api/users

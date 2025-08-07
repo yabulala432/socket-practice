@@ -1,0 +1,29 @@
+### Get Messages
+GET http://localhost:5000/api/messages
+
+### Create User 1
+POST http://localhost:4000/api/users
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "email": "user1@example.com",
+  "password": "password123",
+  "sex": "male",
+  "age": 30
+}
+
+### Create User 2
+POST http://localhost:4000/api/users
+Content-Type: application/json
+
+{
+  "username": "user2",
+  "email": "user2@example.com",
+  "password": "Bbc&12C",
+  "sex": "females",
+  "age": 25
+}
+
+### Get Users
+GET http://localhost:4000/api/users
